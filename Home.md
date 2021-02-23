@@ -34,6 +34,6 @@ Percentage calculation applied to currencies.
 
 The system supports a little bit of complex calculation like
 ```
-15.5 is what % of 1100   |   1.41
-180 is 10% of what       | 200.00
+15.5 is what % of 1100   |   %14.09090909
+180 is 10% of what       |   1800
 ```
