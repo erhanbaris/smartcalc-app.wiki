@@ -9,21 +9,30 @@ For now, supports **USD**, **TRY**, **EUR**, **BGN** conversion. It is planned i
 You can do normal mathematical calculation with SmartCalc
 
 ```
-10 * 20        |  200.00
-30 / 3         |   10,00
-10 * 20 + 40   |  240.00
+10 * 20        |  200
+30 / 3         |   10
+10 * 20 + 40   |  240
+10 / 3         |    3.33333333
 ```
 
 Also support percentage calculation.
 ```
-10% of 200    |  20.00
-10% off 200   | 180.00
-10% on 200    | 220.00
-120 + 10%     | 132.00
-500 - 30%     | 350.00
+10% of 200    |  20
+10% off 200   | 180
+10% on 200    | 220
+120 + 10%     | 132
+500 - 30%     | 350
+```
+Percentage calculation applied to currencies.
+```
+10% of 200 try    | ₺20,00
+10% off 200 try   | ₺180,00
+10% on 200 try    | ₺220,00
+120 usd + 10%     | $132.00
+500 euro - 30%    | 350,00 €
 ```
 
-Also it support a little bit complex calculation like
+The system supports a little bit of complex calculation like
 ```
 15.5 is what % of 1100   |   1.41
 180 is 10% of what       | 200.00
